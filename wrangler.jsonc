@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "m3u-proxy",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-30",
+  "vars": {
+    "ALLOWED_ORIGIN": "*",
+    "REQUEST_TIMEOUT_MS": "30000"
+  }
+}
