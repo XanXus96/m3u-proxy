@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: m3u-proxy
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: REQUEST_TIMEOUT_MS
+        value: "30000"
+      - key: ALLOWED_ORIGIN
+        value: "*"
